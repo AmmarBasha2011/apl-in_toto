@@ -1,0 +1,20 @@
+{
+  "name": "in_toto",
+  "package": "in-toto",
+  "version": "1.0.0",
+  "title": "مكتبة in_toto — مكتبة in_toto للغة APL للغة APL",
+  "description": "مكتبة in_toto للغة APL. كلمات عربية للغة APL تلف حزمة in_toto.",
+  "entry": "in_toto_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "in-toto"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "in_toto"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-in_toto"
+}
